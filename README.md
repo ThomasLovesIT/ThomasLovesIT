@@ -12,10 +12,10 @@ I am a passionate developer and networking enthusiast. I love building web appli
 
 ---
 
-### 🚀 What I'm currently working on
-*   📡 **Networking:** I am currently studying and preparing for my **CCNA (Cisco Certified Network Associate)** certification.
-*   💻 **Web Development:** I build small-scale applications and websites to solve specific problems using **Laravel** and the **MERN Stack**.
-*   🎓 **Studies:** Surviving my 3rd year of IT!
+###  What I'm currently working on
+*    **Networking:** I am currently studying and preparing for my **CCNA (Cisco Certified Network Associate)** certification.
+*    **Web Development:** I build small-scale applications and websites to solve specific problems using **Laravel** and the **MERN Stack**.
+*    **Studies:** Surviving my 3rd year of IT!
 
 ---
 
@@ -43,12 +43,7 @@ I am a passionate developer and networking enthusiast. I love building web appli
 
 ---
 
-### 📊 GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical" height="160" alt="Thomas' Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical" height="160" alt="Top Languages" />
-</div>
 
 <div align="center">
   <sub>Check out my repositories below to see my latest projects!</sub>
