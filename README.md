@@ -1,12 +1,12 @@
 <div align="center">
 
-# Hi there, I'm Thomas Joaquin Bernardo! 👋
+# Hi there, I'm Thomas Joaquin Bernardo! 
 
 ### 👨‍💻 3rd Year IT Student based in the Philippines 🇵🇭
 
-I am a passionate developer and networking enthusiast. I love building web applications that solve practical, everyday problems.
+I am a 3rd Year IT student in LPU
 
-[Connect with me on LinkedIn](https://linkedin.com/in/your-profile-link) • [View My Portfolio](https://your-portfolio-link.com)
+
 
 </div>
 
@@ -15,7 +15,7 @@ I am a passionate developer and networking enthusiast. I love building web appli
 ###  What I'm currently working on
 *    **Networking:** I am currently studying and preparing for my **CCNA (Cisco Certified Network Associate)** certification.
 *    **Web Development:** I build small-scale applications and websites to solve specific problems using **Laravel** and the **MERN Stack**.
-*    **Studies:** Surviving my 3rd year of IT!
+*    **Studies:** 3rd year of IT!
 
 ---
 
