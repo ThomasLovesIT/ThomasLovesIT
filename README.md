@@ -1,27 +1,26 @@
 <div align="center">
 
-# Hi there, I'm Thomas Joaquin Bernardo! 
+# Hi, I'm Thomas Joaquin Bernardo 👋
 
-### 👨‍💻 3rd Year IT Student based in the Philippines 🇵🇭
+### 3rd Year IT Student · Lyceum of the Philippines University 🇵🇭
 
-I am a 3rd Year IT student in LPU
-
-
+Aspiring network engineer working toward a career in **cybersecurity** and **cloud**.
 
 </div>
 
 ---
 
-###  What I'm currently working on
-*    **Networking:** I am currently studying and preparing for my **CCNA (Cisco Certified Network Associate)** certification.
-*    **Web Development:** I build small-scale applications and websites to solve specific problems using **Laravel** and the **MERN Stack**.
-*    **Studies:** 3rd year of IT!
+### What I'm working on
+
+- **Networking** — Building a foundation in routing, switching, and network fundamentals as I aim for an entry-level networking role.
+- **Web Development** — Building small-scale apps and websites to solve specific problems using **Laravel** and the **MERN stack**.
+- **Where I'm headed** — Networking is the starting point; my longer-term goal is to move into **cybersecurity** or **cloud**.
 
 ---
 
-### 🛠️ Languages and Tools
+### Languages and Tools
 
-<p align="left"> 
+<p align="left">
   <!-- Frontend -->
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
@@ -43,8 +42,6 @@ I am a 3rd Year IT student in LPU
 
 ---
 
-
-
 <div align="center">
-  <sub>Check out my repositories below to see my latest projects!</sub>
+  <sub>Check out my repositories below to see what I've been building.</sub>
 </div>
