@@ -2,7 +2,7 @@
 
 # Hi, I'm Thomas Joaquin Bernardo 👋
 
-### 3rd Year IT Student · Lyceum of the Philippines University 🇵🇭
+### 4th Year IT Student · Lyceum of the Philippines University 🇵🇭
 
 Aspiring network engineer working toward a career in **cybersecurity** and **cloud**.
 
